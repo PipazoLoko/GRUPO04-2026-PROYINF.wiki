@@ -1,4 +1,4 @@
-# Wiki GRUPO04-2026
+## Wiki GRUPO04-2026
 
 Secciones:
 
